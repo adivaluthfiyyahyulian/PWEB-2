@@ -1,0 +1,46 @@
+body{
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(rgba(0,0,0,0.65),rgba(0,0,0,0.65)),
+    url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1600');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+.title{
+    font-family:'Great Vibes',cursive;
+    font-size:60px;
+    letter-spacing:3px;
+}
+
+.card{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.2);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.6);
+}
+
+.card img{
+    height:260px;
+    object-fit:cover;
+    border-top-left-radius:20px;
+    border-top-right-radius:20px;
+}
+
+.price{
+    color:#ffd699;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.btn-next{
+    border-radius:50px;
+    padding:10px 40px;
+}
